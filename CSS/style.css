@@ -1,0 +1,64 @@
+/* CSS Common Code Start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    background-color: #8299b0;
+}
+a{
+    text-decoration: none;
+}
+.cotainer{
+    max-width: 1000px;
+    margin: auto;
+}
+/* CSS Common Code End */
+
+/* Card Container Start */
+.card-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card{
+    width: 350px;
+    margin: 15px;
+    padding: 15px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.card img{
+    width: 100%;
+    height: auto;
+   
+}
+.card-content{
+    padding: 20px;
+}
+.card-content h1{
+    font-size: 20px;
+    text-align: center;
+    color: #000;
+    margin-bottom: 10px;
+}
+.card-content p{
+    font-size: 16px;
+    color: #000;
+    margin-bottom: 10px;
+}
+.card-btn{
+    display: inline-block;
+    background-color: #3498db;
+    color: #fff;
+    border-radius: 5px;
+    padding: 8px 16px;
+    transition: 0.35s;
+}
+.card-btn:hover{
+    background-color: brown;
+    color: white;
+}
